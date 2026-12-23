@@ -1,0 +1,124 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+  background-color: #f0f6ff;
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.container {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(11, 87, 208, 0.12);
+  text-align: center;
+  width: 90%;
+  max-width: 480px;
+  border-top: 6px solid #0b57d0;
+}
+
+h1 {
+  font-size: 1.6rem;
+  color: #0b57d0;
+  margin-bottom: 0.4rem;
+}
+
+.sous-titre {
+  color: #475569;
+  font-size: 0.95rem;
+  margin-bottom: 1.5rem;
+}
+
+.scores {
+  display: flex;
+  justify-content: space-around;
+  background: #eff6ff;
+  padding: 1rem;
+  border-radius: 10px;
+  margin-bottom: 1.8rem;
+}
+
+.score-box span {
+  display: block;
+  font-size: 0.85rem;
+  color: #475569;
+  text-transform: uppercase;
+}
+
+.score-box strong {
+  font-size: 1.8rem;
+  color: #0b57d0;
+}
+
+.choix-boutons {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 1.8rem;
+}
+
+.btn-choix {
+  flex: 1;
+  padding: 14px 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 2px solid #cbd5e1;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.btn-choix:hover {
+  border-color: #0b57d0;
+  background-color: #eff6ff;
+  transform: translateY(-2px);
+}
+
+.resultat-zone {
+  min-height: 85px;
+  padding: 1rem;
+  background: #f8fafc;
+  border-radius: 10px;
+  margin-bottom: 1.5rem;
+}
+
+#recap-choix {
+  font-size: 0.95rem;
+  color: #334155;
+  margin-bottom: 0.5rem;
+}
+
+#message-resultat {
+  font-size: 1.3rem;
+}
+
+/* Classes dynamiques ajoutées par JavaScript */
+.gagne { color: #16a34a; }
+.perdu { color: #dc2626; }
+.egalite { color: #d97706; }
+
+.btn-reset {
+  background-color: #0b57d0;
+  color: #ffffff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-reset:hover {
+  background-color: #0842a0;
+}
