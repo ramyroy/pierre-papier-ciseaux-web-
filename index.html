@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pierre - Papier - Ciseaux</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <main class="container">
+    <h1>Pierre • Papier • Ciseaux</h1>
+    <p class="sous-titre">Affrontez l'ordinateur ! Faites votre choix :</p>
+
+    <!-- Tableau des scores -->
+    <div class="scores">
+      <div class="score-box">
+        <span>Vous</span>
+        <strong id="score-joueur">0</strong>
+      </div>
+      <div class="score-box">
+        <span>Ordinateur</span>
+        <strong id="score-ordi">0</strong>
+      </div>
+    </div>
+
+    <!-- Les 3 boutons de choix -->
+    <div class="choix-boutons">
+      <button class="btn-choix" data-choix="pierre">🪨 Pierre</button>
+      <button class="btn-choix" data-choix="papier">📄 Papier</button>
+      <button class="btn-choix" data-choix="ciseaux">✂️ Ciseaux</button>
+    </div>
+
+    <!-- Zone d'affichage du résultat -->
+    <div class="resultat-zone">
+      <p id="recap-choix">En attente de votre coup...</p>
+      <h2 id="message-resultat"></h2>
+    </div>
+
+    <!-- Bouton rejouer / remettre à zéro -->
+    <button id="btn-rejouer" class="btn-reset">🔄 Rejouer (Remettre à zéro)</button>
+  </main>
+
+</body>
+</html>
